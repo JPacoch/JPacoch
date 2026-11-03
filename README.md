@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm <a href="https://jakubpacocha.com" target="_blank">Jakub Pacocha</a></h1>
+<h1 align="center">Hi there</a></h1>
 
 <p align="center">
   I'm an AI Engineer based in Bydgoszcz, Poland. I specialize in building <strong>RAG architectures</strong>, scalable <strong>ML infrastructure</strong>, and leveraging <strong>spatial data</strong> for impactful solutions.
