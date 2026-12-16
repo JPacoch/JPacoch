@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="34" viewBox="0 0 96 34" role="img" aria-label="Say hello">
+  <rect x="0.5" y="0.5" width="95" height="33" rx="16.5" fill="#0d1117" stroke="#86868b" stroke-width="1" />
+  <text x="48" y="21" text-anchor="middle" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" letter-spacing="-0.12">Say hello</text>
+</svg>
