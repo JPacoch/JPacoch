@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="hl-title hl-desc">
   <title id="hl-title">Focus areas</title>
-  <desc id="hl-desc">Two Material 3 dark cards: Engineering covering RAG and spatial systems, and Outside work covering civic tech, Lean 4 proofs and essays.</desc>
+  <desc id="hl-desc">Two Material 3 dark cards: AI Engineering covering retrieval, ML, AI and LLMOps, and Civic tech and geoinformatics covering spatial data layers and public maps.</desc>
   <defs>
     <style>
       .m3 {
@@ -28,9 +28,9 @@
     <polyline points="1,10.5 10,15 19,10.5" />
     <polyline points="1,14.5 10,19 19,14.5" />
   </g>
-  <text x="32" y="102" class="m3 title">RAG &amp; spatial systems</text>
-  <text x="32" y="128" class="m3 body">Retrieval pipelines, ML infrastructure</text>
-  <text x="32" y="148" class="m3 body">and geoinformatics.</text>
+  <text x="32" y="102" class="m3 title">AI Engineering</text>
+  <text x="32" y="128" class="m3 body">Retrieval systems, ML infrastructure,</text>
+  <text x="32" y="148" class="m3 body">applied AI and LLMOps.</text>
 
   <!-- Card 2: Outside work (M3 Surface Container, 28px radius) -->
   <rect x="448" y="0" width="432" height="176" rx="28" fill="#1B1F27" />
@@ -39,7 +39,7 @@
     <circle cx="10" cy="10" r="8.5" />
     <polygon points="13,7 11.2,11.2 7,13 8.8,8.8" fill="#A8C7FA" stroke="none" />
   </g>
-  <text x="480" y="102" class="m3 title">Civic tech &amp; essays</text>
-  <text x="480" y="128" class="m3 body">NGO tools, Lean 4 proofs and writing</text>
-  <text x="480" y="148" class="m3 body">at From the Cabinet.</text>
+  <text x="480" y="102" class="m3 title">Civic tech &amp; geoinformatics</text>
+  <text x="480" y="128" class="m3 body">Spatial data layers, public maps</text>
+  <text x="480" y="148" class="m3 body">and tools built with NGOs.</text>
 </svg>
