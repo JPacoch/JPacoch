@@ -1,49 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" role="img" aria-labelledby="hl-title hl-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="hl-title hl-desc">
   <title id="hl-title">Focus areas</title>
-  <desc id="hl-desc">Two dark cards summarizing engineering work in RAG and spatial systems, and outside work in civic tech, Lean 4 proofs and writing at From the Cabinet.</desc>
+  <desc id="hl-desc">Two Material 3 dark cards: Engineering covering RAG and spatial systems, and Outside work covering civic tech, Lean 4 proofs and essays.</desc>
   <defs>
     <style>
-      .display {
-        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      .m3 {
+        font-family: 'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       }
-      .text {
-        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      .title {
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: -0.2px;
+        fill: #E3E3E3;
       }
-      .label {
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: -0.12px;
-        fill: #86868b;
-      }
-      .card-title {
-        font-size: 24px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        fill: #f5f5f7;
-      }
-      .card-body {
+      .body {
         font-size: 14px;
         font-weight: 400;
-        letter-spacing: -0.224px;
-        fill: #86868b;
+        fill: #C4C7C5;
       }
     </style>
   </defs>
 
-  <!-- Studio Obsidian Highlights Band (flat, shadowless, 28px radius) -->
-  <rect x="0" y="0" width="880" height="192" rx="28" fill="#161617" />
+  <!-- Card 1: Engineering (M3 Surface Container, 28px radius, transparent outer gap) -->
+  <rect x="0" y="0" width="432" height="176" rx="28" fill="#1B1F27" />
+  <rect x="32" y="28" width="40" height="40" rx="12" fill="#242934" />
+  <g transform="translate(42, 38)" fill="none" stroke="#A8C7FA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="10,2 19,6.5 10,11 1,6.5" />
+    <polyline points="1,10.5 10,15 19,10.5" />
+    <polyline points="1,14.5 10,19 19,14.5" />
+  </g>
+  <text x="32" y="102" class="m3 title">RAG &amp; spatial systems</text>
+  <text x="32" y="128" class="m3 body">Retrieval pipelines, ML infrastructure</text>
+  <text x="32" y="148" class="m3 body">and geoinformatics.</text>
 
-  <!-- Card 1: flat Gallery Black, 28px radius, zero shadow, zero border -->
-  <rect x="20" y="20" width="410" height="152" rx="28" fill="#000000" />
-  <text x="48" y="60" class="text label">Engineering</text>
-  <text x="48" y="96" class="display card-title">RAG &amp; spatial systems</text>
-  <text x="48" y="126" class="text card-body">Retrieval pipelines, ML infrastructure</text>
-  <text x="48" y="146" class="text card-body">and geoinformatics.</text>
-
-  <!-- Card 2: flat Gallery Black, 28px radius, zero shadow, zero border -->
-  <rect x="450" y="20" width="410" height="152" rx="28" fill="#000000" />
-  <text x="478" y="60" class="text label">Outside work</text>
-  <text x="478" y="96" class="display card-title">Civic tech &amp; essays</text>
-  <text x="478" y="126" class="text card-body">NGO tools, Lean 4 geometry proofs</text>
-  <text x="478" y="146" class="text card-body">and writing at From the Cabinet.</text>
+  <!-- Card 2: Outside work (M3 Surface Container, 28px radius) -->
+  <rect x="448" y="0" width="432" height="176" rx="28" fill="#1B1F27" />
+  <rect x="480" y="28" width="40" height="40" rx="12" fill="#242934" />
+  <g transform="translate(490, 38)" fill="none" stroke="#A8C7FA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="8.5" />
+    <polygon points="13,7 11.2,11.2 7,13 8.8,8.8" fill="#A8C7FA" stroke="none" />
+  </g>
+  <text x="480" y="102" class="m3 title">Civic tech &amp; essays</text>
+  <text x="480" y="128" class="m3 body">NGO tools, Lean 4 proofs and writing</text>
+  <text x="480" y="148" class="m3 body">at From the Cabinet.</text>
 </svg>

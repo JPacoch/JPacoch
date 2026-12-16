@@ -1,62 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="hero-title hero-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Jakub Pacocha, AI Engineer</title>
-  <desc id="hero-desc">Dark gallery hero for Jakub Pacocha, AI Engineer in Bydgoszcz, Poland. RAG architectures, ML infrastructure and spatial data.</desc>
+  <desc id="hero-desc">Material 3 dark header for Jakub Pacocha, AI Engineer in Bydgoszcz, Poland.</desc>
   <defs>
-    <clipPath id="stage-clip">
-      <rect x="0" y="0" width="880" height="320" rx="28" />
+    <clipPath id="m3-clip">
+      <rect x="0" y="0" width="880" height="240" rx="28" />
     </clipPath>
     <style>
+      .m3 {
+        font-family: 'Google Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      .chip {
+        font-size: 12.5px;
+        font-weight: 500;
+        fill: #C4C7C5;
+      }
       .display {
-        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-      }
-      .text {
-        font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif;
-      }
-      .launch {
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: -0.12px;
-        fill: #ff7a29;
-      }
-      .kicker {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: 0.231px;
-        fill: #86868b;
-      }
-      .headline {
-        font-size: 68px;
-        font-weight: 600;
-        letter-spacing: -1.2px;
-        fill: #f5f5f7;
+        font-size: 52px;
+        font-weight: 500;
+        letter-spacing: -1.1px;
+        fill: #E3E3E3;
       }
       .sub {
-        font-size: 17px;
+        font-size: 16.5px;
         font-weight: 400;
-        letter-spacing: -0.374px;
-        fill: #86868b;
+        fill: #C4C7C5;
       }
     </style>
   </defs>
 
-  <g clip-path="url(#stage-clip)">
-    <!-- Flat Gallery Black surface, zero gradients, zero shadows -->
-    <rect x="0" y="0" width="880" height="320" rx="28" fill="#000000" />
+  <g clip-path="url(#m3-clip)">
+    <!-- M3 Surface Container -->
+    <rect x="0" y="0" width="880" height="240" rx="28" fill="#1B1F27" />
 
-    <!-- Flat cropped monochrome spatial contours rising along the lower edge -->
-    <path d="M -20 320 L -20 278 C 140 246, 280 288, 440 254 C 600 220, 740 264, 900 244 L 900 320 Z" fill="#111113" />
-    <path d="M -20 320 L -20 294 C 165 268, 305 298, 440 268 C 575 238, 725 282, 900 266 L 900 320 Z" fill="#18181b" />
-    <path d="M -20 320 L -20 308 C 190 288, 325 310, 440 286 C 555 262, 710 298, 900 288 L 900 320 Z" fill="#222226" />
+    <!-- Calm Material 3 tonal geometric motif -->
+    <circle cx="756" cy="120" r="144" fill="#202530" />
+    <circle cx="756" cy="120" r="96" fill="#242934" />
+    <circle cx="756" cy="120" r="52" fill="none" stroke="#323846" stroke-width="1.25" />
+    <circle cx="756" cy="120" r="16" fill="#2B3240" />
+    <circle cx="756" cy="120" r="4.5" fill="#A8C7FA" />
 
-    <!-- Fine 1px monochrome ridge hairline + crisp monochrome coordinate point -->
-    <path d="M -20 294 C 165 268, 305 298, 440 268 C 575 238, 725 282, 900 266" fill="none" stroke="#2c2c2e" stroke-width="1" />
-    <circle cx="440" cy="268" r="8" fill="none" stroke="#f5f5f7" stroke-opacity="0.24" stroke-width="1" />
-    <circle cx="440" cy="268" r="3" fill="#f5f5f7" />
+    <!-- Tonal location chip -->
+    <rect x="44" y="42" width="154" height="28" rx="14" fill="#242934" />
+    <circle cx="60" cy="56" r="3.5" fill="#A8C7FA" />
+    <text x="72" y="60" class="m3 chip">Bydgoszcz, Poland</text>
 
-    <!-- Centered Apple Hero Product Stage typography -->
-    <text x="440" y="54" text-anchor="middle" class="text launch">Bydgoszcz, Poland</text>
-    <text x="440" y="84" text-anchor="middle" class="display kicker">AI Engineer</text>
-    <text x="440" y="152" text-anchor="middle" class="display headline">Jakub Pacocha</text>
-    <text x="440" y="190" text-anchor="middle" class="text sub">RAG architectures, ML infrastructure and spatial data.</text>
+    <!-- Left-aligned M3 Display & Supporting text -->
+    <text x="44" y="136" class="m3 display">Jakub Pacocha</text>
+    <text x="44" y="176" class="m3 sub">AI Engineer · RAG, ML infrastructure and spatial data.</text>
   </g>
 </svg>

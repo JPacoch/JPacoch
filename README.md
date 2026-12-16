@@ -1,13 +1,12 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="Jakub Pacocha, AI Engineer in Bydgoszcz, Poland" width="100%" />
-</div>
+<img src="./assets/hero.svg" alt="Jakub Pacocha, AI Engineer in Bydgoszcz, Poland" width="100%" />
 
 <br />
 
-<div align="center">
-  <a href="https://jakubpacocha.com"><img src="./assets/btn-site.svg" alt="jakubpacocha.com" height="34" /></a>
-  <a href="mailto:pacochp@gmail.com"><img src="./assets/btn-email.svg" alt="Say hello" height="34" /></a>
-</div>
+<p>
+  <a href="https://jakubpacocha.com"><img src="./assets/btn-site.svg" alt="jakubpacocha.com" height="36" /></a>
+  &nbsp;
+  <a href="mailto:pacochp@gmail.com"><img src="./assets/btn-email.svg" alt="Say hello" height="36" /></a>
+</p>
 
 <br />
 
@@ -17,16 +16,8 @@ Outside work I collaborate with NGOs on civic tech and write about philosophy an
 
 <br />
 
-<div align="center">
-  <img src="./assets/highlights.svg" alt="Engineering: RAG and spatial systems. Outside work: civic tech and essays." width="100%" />
-</div>
+<img src="./assets/highlights.svg" alt="RAG and spatial systems; Civic tech and essays" width="100%" />
 
 <br />
 
-<div align="center">
-  <a href="https://jakubpacocha.com">Website</a> ·
-  <a href="https://fromthecabinet.com">From the Cabinet</a> ·
-  <a href="https://www.linkedin.com/in/jakubpacocha/">LinkedIn</a> ·
-  <a href="https://x.com/JakubPacocha">X</a> ·
-  <a href="mailto:pacochp@gmail.com">pacochp@gmail.com</a>
-</div>
+[Website](https://jakubpacocha.com) &nbsp;·&nbsp; [From the Cabinet](https://fromthecabinet.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jakubpacocha/) &nbsp;·&nbsp; [X](https://x.com/JakubPacocha) &nbsp;·&nbsp; [pacochp@gmail.com](mailto:pacochp@gmail.com)
